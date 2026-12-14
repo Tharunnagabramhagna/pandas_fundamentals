@@ -1,0 +1,16 @@
+,app_name,country,region_1,region_2,category,review_text,reviewer_handle,points,rating,price,developer,developer_handle,platform,version,is_verified,downloads
+0,FocusFlow,Sweden,Stockholm,,Productivity,Clean minimal interface and zero distractions during deep work sessions.,@tech_arjun,95.0,4.8,,Nordic Labs,@nordiclabs,Android,3.4.1,True,500000
+1,PulseFit,US,California,Bay Area,Health & Fitness,"Great workout tracking, though heart-rate sync lags occasionally.",@fit_maya,98.0,4.3,4.99,Kinetix Studio,@kinetix_dev,iOS,2.1.0,True,120000
+2,ByteCompiler,Unknown,,,Developer Tools,Fast offline C++ and Python execution with crisp syntax highlighting.,@dev_rohan,98.0,4.9,,CodeForge,@codeforge_io,Android,5.0.2,True,1000000
+3,SoundWave,UK,Greater London,London,Music & Audio,Lossless audio streaming works smoothly even on weak mobile data.,,92.0,4.6,9.99,Aether Audio,,iOS,4.8.0,False,850000
+4,PixelCanvas,Canada,Ontario,Toronto,Art & Design,Intuitive layer controls and custom brushes for quick UI wireframing.,@ui_sara,94.0,4.7,14.99,Studio Grid,@studiogrid,iPadOS,1.9.4,True,340000
+5,BudgetPilot,Unknown,,,Finance,Automatic expense categorization saves hours every month.,@tech_arjun_reddy,90.0,4.5,,FinSight Corp,@finsight_hq,Android,6.2.0,True,720000
+6,SkyWatch,Germany,Bavaria,,Weather,Hyper-local radar alerts are accurate down to the exact neighborhood.,@fit_maya,81.0,4.4,2.99,AeroMetrics,@aerometrics,iOS,3.1.8,True,410000
+7,NoteVault,Sweden,Stockholm,,Productivity,"Markdown sync is reliable, but search across large folders feels slow.",@dev_rohan,81.0,3.9,,Nordic Labs,@nordiclabs,Android,2.7.5,False,290000
+8,ChefCraft,Italy,Lombardy,,Food & Drink,Step-by-step timers and ingredient scaling make meal prep effortless.,,96.0,4.8,3.99,Culina Apps,,iOS,1.5.2,True,180000
+9,DriftRacer,Japan,Kanto,Tokyo,Games,Smooth 120fps physics and responsive controls without intrusive ads.,@gamer_kiran,91.0,4.6,1.99,Apex Interactive,@apexgames,Android,1.12.0,True,2500000
+10,LinguaLeap,Unknown,,,Education,Bite-sized pronunciation drills helped build daily speaking confidence.,@ui_sara,93.0,4.7,,Polyglot Ed,@polygloted,iOS,8.3.1,True,960000
+11,QueryLab,US,California,Bay Area,Developer Tools,Handy SQLite and CSV inspector for quick mobile database debugging.,@dev_rohan,84.0,4.5,4.99,CodeForge,@codeforge_io,Android,2.0.1,True,95000
+12,ZenSleep,UK,,,Health & Fitness,Ambient soundscapes and smart alarm wake-up work like a charm.,,84.0,4.2,,Aether Audio,,iOS,3.6.0,False,610000
+13,TaskMatrix,Canada,Ontario,Toronto,Productivity,Kanban boards and keyboard shortcuts rival full desktop apps.,@tech_arjun_reddy,97.0,4.9,11.99,Studio Grid,@studiogrid,iPadOS,4.1.0,True,430000
+14,CloudVault,Unknown,,,Utilities,Encrypted backups run silently in the background with minimal battery drain.,@gamer_kiran,92.0,4.6,,ZeroTrust Systems,@zerotrust_dev,Android,7.0.3,True,1500000

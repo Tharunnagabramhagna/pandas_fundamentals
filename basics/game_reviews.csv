@@ -1,0 +1,13 @@
+,game_title,country,region_1,region_2,genre,review_text,reviewer_handle,points,rating,price,studio,studio_handle,platform,release_year,is_verified,hours_played
+0,CyberDrift 2099,Poland,Masovia,Warsaw,Action RPG,"Deep narrative choices and fluid cybernetic combat mechanics.",@pixel_dev,94,4.7,59.99,RedVortex,@redvortex_games,PC,2025,True,142
+1,Hollow Peak,Australia,South Australia,Adelaide,Metroidvania,"Hand-drawn subterranean art and razor-sharp boss encounters.",@indie_scout,96,4.8,14.99,CherryForge,@cherryforge,Switch,2024,True,68
+2,Starfield Echo,US,Washington,Seattle,Sci-Fi Sim,"Vast planetary exploration, though inventory menus feel clunky.",@astro_gamer,83,4.1,69.99,Nebula Works,@nebulaworks,PC,2025,True,95
+3,Tactics Ogre Reborn,Japan,Kanto,Tokyo,Strategy,"Rewarding turn-based squad positioning with classic political intrigue.",@tactician_k,91,4.6,49.99,SquareQuest,,PS5,2023,False,110
+4,Verdant Valley,UK,Greater London,London,Cozy Sim,"Relaxing pixel farming loop with seasonal town festivals.",@cozy_tea,95,4.8,19.99,MeadowBit,@meadowbit_uk,PC,2024,True,215
+5,Frostline Outpost,Canada,Quebec,Montreal,Survival,"Tense resource management during relentless winter storms.",@north_play,88,4.4,,Snowcap Studio,@snowcap_dev,PC,2025,True,54
+6,Neon Circuit,Sweden,Stockholm,,Racing,"Blistering synthwave soundtrack paired with tight arcade drifting.",@synth_racer,89,4.5,24.99,Nordic Speed,@nordicspeed,PS5,2024,True,39
+7,Aether Chronicles,Japan,Kansai,Osaka,JRPG,"Memorable party chemistry and orchestral battle themes.",@jrpg_fan,92,4.6,59.99,CrystalByte,@crystalbyte_jp,Switch,2025,True,87
+8,Iron Bastion,Germany,Bavaria,Munich,Strategy,"Complex medieval supply chains that reward patient city builders.",@strategy_max,86,4.3,39.99,Rhein Games,,PC,2023,False,130
+9,Shadow Veil,France,Île-de-France,Paris,Stealth,"Multiple vertical infiltration routes make every mission replayable.",@stealth_ops,90,4.5,44.99,Lumiere Interactive,@lumiere_games,PS5,2024,True,47
+10,Chrono Forge,US,California,San Francisco,Roguelike,"Creative weapon synergies keep every dungeon run unpredictable.",@rogue_runner,93,4.7,29.99,BayArea Devs,@bayareadevs,PC,2025,True,164
+11,Oceanic Drift,New Zealand,Wellington,,Adventure,"Serene underwater photography with ambient acoustic scoring.",@dive_deep,85,4.2,,Kauri Interactive,@kauri_nz,Switch,2024,True,22

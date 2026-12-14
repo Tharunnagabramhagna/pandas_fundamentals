@@ -1,22 +1,22 @@
-,country,description,points,price,taster_name,title,variety,winery
-0,Chile,"Vibrant tropical notes of passionfruit and guava with crisp citrus acidity.",89,14.0,Michael Schachner,Casillero 2021 Reserva Sauvignon Blanc (Central Valley),Sauvignon Blanc,Casillero
-1,Australia,"Rich dark plum, black pepper, and eucalyptus with velvety tannins.",93,42.0,Joe Czerwinski,Penfolds 2019 Bin 28 Kalimna Shiraz (South Australia),Shiraz,Penfolds
-2,New Zealand,"Zesty lime peel, freshly cut grass, and bright tropical gooseberry.",91,22.0,Joe Czerwinski,Cloudy Bay 2022 Sauvignon Blanc (Marlborough),Sauvignon Blanc,Cloudy Bay
-3,Italy,"Delicate aromas of white peach, almond blossom, and crisp pear.",88,18.0,Kerin O'Keefe,Santa Margherita 2021 Pinot Grigio (Valdadige),Pinot Grigio,Santa Margherita
-4,France,"Elegant red cherry, forest floor, and subtle baking spice.",95,85.0,Roger Voss,Domaine Drouhin 2018 Clos des Mouches Pinot Noir (Beaune),Pinot Noir,Domaine Drouhin
-5,South Africa,"Juicy tropical pineapple and toasted oak with a creamy finish.",90,26.0,Lauren Buzzeo,Ken Forrester 2020 Old Vine Reserve Chenin Blanc (Stellenbosch),Chenin Blanc,Ken Forrester
-6,US,"Lush blackberry jam, dark chocolate, and sweet vanilla bean.",94,58.0,Virginie Boone,Ridge 2019 Lytton Springs Zinfandel (Dry Creek Valley),Zinfandel,Ridge
-7,Spain,"Bright strawberry, watermelon, and fruity summer berry notes.",86,11.0,Michael Schachner,Marqués de Cáceres 2022 Rosé (Rioja),Rosé,Marqués de Cáceres
-8,Austria,"Crisp green apple, white pepper, and stony minerality.",92,29.0,Anne Krebiehl MW,Domäne Wachau 2021 Federspiel Terrassen Grüner Veltliner (Wachau),Grüner Veltliner,Domäne Wachau
-9,Italy,"Bold dried fig, leather, licorice, and roasted espresso.",96,,Kerin O'Keefe,Gaja 2016 Barbaresco Nebbiolo (Piedmont),Nebbiolo,Gaja
-10,France,"Toasted brioche, baked apple, and fine persistent bubbles.",94,64.0,Roger Voss,Bollinger NV Special Cuvée Champagne Blend (Champagne),Champagne Blend,Bollinger
-11,Chile,"Smooth blackcurrant, bell pepper, and smoky cedarwood.",88,16.0,Michael Schachner,Montes 2020 Alpha Carmenère (Colchagua Valley),Carmenère,Montes
-12,US,"Bright fruity raspberry, pomegranate, and silky rose petal.",91,36.0,Paul Gregutt,Willamette Valley 2020 Estate Pinot Noir (Willamette Valley),Pinot Noir,Willamette Valley
-13,Germany,"Sweet apricot, honeyed nectarine, and slate minerality.",93,31.0,Anna Lee C. Iijima,Dr. Loosen 2021 Blue Slate Kabinett Riesling (Mosel),Riesling,Dr. Loosen
-14,Australia,"Full-bodied cassis, mint leaf, and dark cocoa.",90,25.0,Joe Czerwinski,Jacob's Creek 2019 Reserve Cabernet Sauvignon (Barossa Valley),Cabernet Sauvignon,Jacob's Creek
-15,Portugal,"Sweet dried raisin, caramel, walnut, and warm spice.",95,55.0,Roger Voss,Taylor Fladgate NV 20 Year Old Tawny Port (Douro),Port,Taylor Fladgate
-16,New Zealand,"Bright tropical mango and grapefruit with a clean mineral finish.",89,,Joe Czerwinski,Villa Maria 2022 Private Bin Pinot Gris (Marlborough),Pinot Gris,Villa Maria
-17,Argentina,"Ripe blackberry, violet floral notes, and smoky vanilla.",91,21.0,Michael Schachner,Catena Zapata 2020 High Mountain Vines Malbec (Mendoza),Malbec,Catena Zapata
-18,South Africa,"Fresh fruity melon, lemon curd, and subtle crushed herb.",87,13.0,Lauren Buzzeo,Mulderbosch 2022 Sauvignon Blanc (Western Cape),Sauvignon Blanc,Mulderbosch
-19,France,"Silky black cherry, truffle, and graphite with structured tannins.",94,72.0,Roger Voss,Château Margaux 2015 Premier Grand Cru Classé Bordeaux Blend (Margaux),Bordeaux Blend,Château Margaux
-20,Canada,"Rich honeyed apricot, tropical mango, and candied orange peel with crisp acidity.",84,48.0,Paul Gregutt,Inniskillin 2020 Niagara Estate Vidal Icewine (Niagara Peninsula),Vidal Blanc,Inniskillin
+,country,description,points,price,province,taster_name,title,variety,winery,star_ratings
+0,Chile,"Vibrant tropical notes of passionfruit and guava with crisp citrus acidity.",89,14.0,Central Valley,Michael Schachner,Casillero 2021 Reserva Sauvignon Blanc (Central Valley),Sauvignon Blanc,Casillero,2
+1,Australia,"Rich dark plum, black pepper, and eucalyptus with velvety tannins.",93,42.0,South Australia,Joe Czerwinski,Penfolds 2019 Bin 28 Kalimna Shiraz (South Australia),Shiraz,Penfolds,2
+2,New Zealand,"Zesty lime peel, freshly cut grass, and bright tropical gooseberry.",91,22.0,Marlborough,Joe Czerwinski,Cloudy Bay 2022 Sauvignon Blanc (Marlborough),Sauvignon Blanc,Cloudy Bay,2
+3,Italy,"Delicate aromas of white peach, almond blossom, and crisp pear.",88,18.0,Northeastern Italy,Kerin O'Keefe,Santa Margherita 2021 Pinot Grigio (Valdadige),Pinot Grigio,Santa Margherita,2
+4,France,"Elegant red cherry, forest floor, and subtle baking spice.",95,85.0,Burgundy,Roger Voss,Domaine Drouhin 2018 Clos des Mouches Pinot Noir (Beaune),Pinot Noir,Domaine Drouhin,3
+5,South Africa,"Juicy tropical pineapple and toasted oak with a creamy finish.",90,26.0,Stellenbosch,Lauren Buzzeo,Ken Forrester 2020 Old Vine Reserve Chenin Blanc (Stellenbosch),Chenin Blanc,Ken Forrester,2
+6,US,"Lush blackberry jam, dark chocolate, and sweet vanilla bean.",94,58.0,California,Virginie Boone,Ridge 2019 Lytton Springs Zinfandel (Dry Creek Valley),Zinfandel,Ridge,2
+7,Spain,"Bright strawberry, watermelon, and fruity summer berry notes.",86,11.0,Northern Spain,Michael Schachner,Marqués de Cáceres 2022 Rosé (Rioja),Rosé,Marqués de Cáceres,2
+8,Austria,"Crisp green apple, white pepper, and stony minerality.",92,29.0,Wachau,Anne Krebiehl MW,Domäne Wachau 2021 Federspiel Terrassen Grüner Veltliner (Wachau),Grüner Veltliner,Domäne Wachau,2
+9,Italy,"Bold dried fig, leather, licorice, and roasted espresso.",96,,Piedmont,Kerin O'Keefe,Gaja 2016 Barbaresco Nebbiolo (Piedmont),Nebbiolo,Gaja,3
+10,France,"Toasted brioche, baked apple, and fine persistent bubbles.",94,64.0,Champagne,Roger Voss,Bollinger NV Special Cuvée Champagne Blend (Champagne),Champagne Blend,Bollinger,2
+11,Chile,"Smooth blackcurrant, bell pepper, and smoky cedarwood.",88,16.0,Colchagua Valley,Michael Schachner,Montes 2020 Alpha Carmenère (Colchagua Valley),Carmenère,Montes,2
+12,US,"Bright fruity raspberry, pomegranate, and silky rose petal.",91,36.0,Oregon,Paul Gregutt,Willamette Valley 2020 Estate Pinot Noir (Willamette Valley),Pinot Noir,Willamette Valley,2
+13,Germany,"Sweet apricot, honeyed nectarine, and slate minerality.",93,31.0,Mosel,Anna Lee C. Iijima,Dr. Loosen 2021 Blue Slate Kabinett Riesling (Mosel),Riesling,Dr. Loosen,2
+14,Australia,"Full-bodied cassis, mint leaf, and dark cocoa.",90,25.0,South Australia,Joe Czerwinski,Jacob's Creek 2019 Reserve Cabernet Sauvignon (Barossa Valley),Cabernet Sauvignon,Jacob's Creek,2
+15,Portugal,"Sweet dried raisin, caramel, walnut, and warm spice.",95,55.0,Douro,Roger Voss,Taylor Fladgate NV 20 Year Old Tawny Port (Douro),Port,Taylor Fladgate,3
+16,New Zealand,"Bright tropical mango and grapefruit with a clean mineral finish.",89,,Marlborough,Joe Czerwinski,Villa Maria 2022 Private Bin Pinot Gris (Marlborough),Pinot Gris,Villa Maria,2
+17,Argentina,"Ripe blackberry, violet floral notes, and smoky vanilla.",91,21.0,Mendoza Province,Michael Schachner,Catena Zapata 2020 High Mountain Vines Malbec (Mendoza),Malbec,Catena Zapata,2
+18,South Africa,"Fresh fruity melon, lemon curd, and subtle crushed herb.",87,13.0,Western Cape,Lauren Buzzeo,Mulderbosch 2022 Sauvignon Blanc (Western Cape),Sauvignon Blanc,Mulderbosch,2
+19,France,"Silky black cherry, truffle, and graphite with structured tannins.",94,72.0,Bordeaux,Roger Voss,Château Margaux 2015 Premier Grand Cru Classé Bordeaux Blend (Margaux),Bordeaux Blend,Château Margaux,2
+20,Canada,"Rich honeyed apricot, tropical mango, and candied orange peel with crisp acidity.",84,48.0,Ontario,Paul Gregutt,Inniskillin 2020 Niagara Estate Vidal Icewine (Niagara Peninsula),Vidal Blanc,Inniskillin,3

@@ -90,7 +90,7 @@ print("\nDisplaying Top Wines which are either from italy or have above 90 point
 print(fd1.loc[(fd1.country == 'Italy') | (fd1.points >= 90)])
 
 print("\nDisplaying Wines from countries Germany and Spain : ")
-# .isin --> in-bulit method (displays the whole data of mentioned columns)
+# .isin --> in-bulit method (displays the whole data of mentioned item)
 print(fd1.loc[fd1.country.isin(['Germany', 'Spain'])])
 
 print("\nDisplaying the data with not null price tag : ")
@@ -122,3 +122,4 @@ print(fd1['critic'])
 print("\nModified wine_reviews file : ")
 print(fd1)
 
+fd1.to_csv("basics/wine_reviews.csv") # Updates the data to csv file
